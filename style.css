@@ -1,0 +1,13 @@
+.under{
+	color : blue;
+
+}
+.card{
+	border-color: blue;
+	padding : 11px;
+	margin : 12px;
+	flex-direction: right;
+	grid-auto-flow: ;
+}
+.
+background-color: lightgray;
